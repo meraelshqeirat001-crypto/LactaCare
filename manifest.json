@@ -1,0 +1,10 @@
+{
+  "name": "LactaCare – رعاية الرضاعة",
+  "short_name": "LactaCare",
+  "description": "Breastfeeding and postpartum support",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fbf8f8",
+  "theme_color": "#b86f82",
+  "icons": []
+}

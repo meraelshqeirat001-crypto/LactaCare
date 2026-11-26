@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#b86f82"><meta name="description" content="LactaCare – Breastfeeding and postpartum support for new mothers.">
+<link rel="manifest" href="manifest.json"><link rel="stylesheet" href="styles.css">
+<title>LactaCare | رعاية الرضاعة</title>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><div class="brand-mark">♡</div><div><strong>LactaCare</strong><small data-i18n="tagline">رعاية الرضاعة وصحة الأم</small></div></div>
+  <div class="top-actions"><button id="langBtn" class="ghost" aria-label="Change language">EN</button><button id="installBtn" class="ghost hidden" data-i18n="install">تثبيت</button></div>
+</header>
+<div class="app-shell">
+<aside class="sidebar">
+  <div class="mother-greeting"><span class="hello" data-i18n="hello">أهلاً بكِ 💗</span><p data-i18n="welcome">رحلتكِ مع الرضاعة، خطوة بخطوة</p></div>
+  <nav id="nav">
+    <button class="nav-item active" data-page="home"><span>⌂</span><b data-i18n="home">الرئيسية</b></button>
+    <button class="nav-item" data-page="feeding"><span>◷</span><b data-i18n="feeding">سجل الرضاعة</b></button>
+    <button class="nav-item" data-page="diapers"><span>♡</span><b data-i18n="diapers">الحفاضات</b></button>
+    <button class="nav-item" data-page="guide"><span>✿</span><b data-i18n="guide">دليل الرضاعة</b></button>
+    <button class="nav-item" data-page="recovery"><span>☼</span><b data-i18n="recovery">تعافي الأم</b></button>
+    <button class="nav-item" data-page="alerts"><span>⚑</span><b data-i18n="alerts">علامات الخطر</b></button>
+    <button class="nav-item" data-page="settings"><span>⚙</span><b data-i18n="settings">الإعدادات والنسخ الاحتياطي</b></button>
+  </nav>
+  <div class="sidebar-note" data-i18n="privacy">بياناتكِ محفوظة على هذا الجهاز. صدّري نسخة احتياطية بانتظام.</div>
+</aside>
+<main id="main">
+<section class="page active" id="page-home">
+  <div class="welcome-banner"><div><p class="eyebrow" data-i18n="carefirst">العناية بكِ وبطفلكِ أولاً</p><h1 data-i18n="hero">كل رضعة هي بداية جميلة</h1><p data-i18n="herosub">تابعي الرضاعة والحفاضات واهتمي بتعافيكِ بعد الولادة.</p></div><div class="hero-art">🤱🏻</div></div>
+  <div class="section-heading"><div><h2 data-i18n="today">ملخص اليوم</h2><p data-i18n="todaydesc">نظرة سريعة على المتابعة اليومية</p></div><span class="date-chip" id="todayDate"></span></div>
+  <div class="stats-grid">
+    <article class="stat-card"><span class="stat-icon pink">◷</span><div><strong id="feedCount">0</strong><small data-i18n="feedsToday">رضعات اليوم</small></div></article>
+    <article class="stat-card"><span class="stat-icon teal">💧</span><div><strong id="wetCount">0</strong><small data-i18n="wetToday">حفاضات بول</small></div></article>
+    <article class="stat-card"><span class="stat-icon peach">♡</span><div><strong id="dirtyCount">0</strong><small data-i18n="stoolToday">حفاضات براز</small></div></article>
+  </div>
+  <div class="two-col">
+    <article class="card"><div class="card-title"><h3 data-i18n="quickactions">إضافة سريعة</h3><span>✦</span></div><div class="quick-actions"><button class="action-tile" data-go="feeding"><span>🤱</span><b data-i18n="logfeed">تسجيل رضعة</b></button><button class="action-tile" data-go="diapers"><span>🧷</span><b data-i18n="logdiaper">تسجيل حفاض</b></button><button class="action-tile" data-go="recovery"><span>🌷</span><b data-i18n="checkin">فحص تعافيكِ</b></button></div></article>
+    <article class="card tip-card"><div class="card-title"><h3 data-i18n="dailyTip">نصيحة اليوم</h3><span>🌸</span></div><p data-i18n="tipText">أطعمي طفلكِ حسب علامات الجوع المبكرة، مثل تحريك الرأس وفتح الفم ومص اليدين، ولا تنتظري البكاء.</p><small data-i18n="tipNote">كل طفل يختلف؛ راقبي الرضاعة والوزن والحفاضات مع مقدم الرعاية الصحية.</small></article>
+  </div>
+  <article class="card alert-preview"><div><span class="alert-symbol">!</span><div><h3 data-i18n="safetyTitle">متى أطلب المساعدة؟</h3><p data-i18n="safetyText">النزف الغزير أو ضيق التنفس أو ألم الصدر أو أفكار إيذاء النفس تستدعي مساعدة عاجلة.</p></div></div><button class="text-btn" data-go="alerts" data-i18n="seeSigns">عرض العلامات ←</button></article>
+</section>
+
+<section class="page" id="page-feeding">
+  <div class="page-heading"><div><p class="eyebrow" data-i18n="track">المتابعة اليومية</p><h1 data-i18n="feedingTitle">سجل الرضاعة</h1><p data-i18n="feedingSub">سجّلي تفاصيل الرضعة لتتابعي نمط طفلكِ.</p></div><span class="page-emoji">🤱</span></div>
+  <div class="content-grid">
+    <article class="card form-card"><h3 data-i18n="addFeed">إضافة رضعة</h3>
+      <form id="feedForm">
+      <label data-i18n="side">الثدي المستخدم</label><div class="choice-row"><label class="choice"><input type="radio" name="side" value="right" checked><span data-i18n="right">الأيمن</span></label><label class="choice"><input type="radio" name="side" value="left"><span data-i18n="left">الأيسر</span></label><label class="choice"><input type="radio" name="side" value="both"><span data-i18n="both">كلاهما</span></label></div>
+      <div class="form-row"><div><label for="feedDuration" data-i18n="duration">المدة (دقيقة)</label><input id="feedDuration" type="number" min="1" max="180" placeholder="15" required></div><div><label for="feedTime" data-i18n="time">الوقت</label><input id="feedTime" type="time" required></div></div>
+      <label for="feedNote" data-i18n="notesOptional">ملاحظات (اختياري)</label><textarea id="feedNote" rows="2" placeholder="..."></textarea>
+      <button class="primary-btn" type="submit" data-i18n="saveFeed">حفظ الرضعة</button></form>
+    </article>
+    <article class="card"><div class="card-title"><h3 data-i18n="feedHistory">رضعات اليوم</h3><span class="counter" id="feedTotal">0</span></div><div id="feedList" class="record-list empty-state" data-empty="noFeeds">لا توجد رضعات مسجلة اليوم.</div></article>
+  </div>
+  <p class="info-strip">ⓘ <span data-i18n="feedInfo">لا توجد مدة واحدة مثالية لكل رضعة. دعي الطفل يكمل الرضعة وراقبي البلع والارتياح وزيادة الوزن.</span></p>
+</section>
+
+<section class="page" id="page-diapers">
+  <div class="page-heading"><div><p class="eyebrow" data-i18n="babyOutput">مؤشرات كفاية الرضاعة</p><h1 data-i18n="diaperTitle">متابعة الحفاضات</h1><p data-i18n="diaperSub">سجّلي البول والبراز يومياً.</p></div><span class="page-emoji">🧷</span></div>
+  <div class="content-grid">
+    <article class="card form-card"><h3 data-i18n="addDiaper">تسجيل حفاض</h3><form id="diaperForm">
+      <label data-i18n="diaperType">نوع الحفاض</label><div class="choice-row"><label class="choice"><input type="radio" name="diaper" value="wet" checked><span>💧 <i data-i18n="wet">بول</i></span></label><label class="choice"><input type="radio" name="diaper" value="dirty"><span>♡ <i data-i18n="dirty">براز</i></span></label><label class="choice"><input type="radio" name="diaper" value="both"><span>＋ <i data-i18n="both">كلاهما</i></span></label></div>
+      <div class="form-row"><div><label for="diaperTime" data-i18n="time">الوقت</label><input id="diaperTime" type="time" required></div><div><label for="diaperNote" data-i18n="notesOptional">ملاحظات</label><input id="diaperNote" placeholder="..."></div></div>
+      <button class="primary-btn" type="submit" data-i18n="saveDiaper">حفظ الحفاض</button></form></article>
+    <article class="card"><h3 data-i18n="diaperToday">حصيلة اليوم</h3><div class="diaper-summary"><div><b id="wetLarge">0</b><span data-i18n="wetDiapers">حفاضات بول</span></div><div><b id="dirtyLarge">0</b><span data-i18n="dirtyDiapers">حفاضات براز</span></div></div><div id="diaperList" class="record-list empty-state" data-empty="noDiapers">لا توجد حفاضات مسجلة اليوم.</div></article>
+  </div>
+  <div class="card guidance-card"><h3 data-i18n="diaperGuide">كيف أقيّم الحفاضات؟</h3><p data-i18n="diaperGuideText">بعد اليوم الخامس تقريباً، غالباً ما يكون وجود 6 حفاضات بول مبللة أو أكثر خلال 24 ساعة مؤشراً مطمئناً، لكنه لا يكفي وحده للحكم على كفاية الحليب. في الأيام الأولى يتغير العدد المتوقع تدريجياً.</p><p class="small-note" data-i18n="diaperCaution">إذا قلّ البول، أو كان الطفل خاملًا أو لا يرضع جيداً، تواصلي مع مقدم الرعاية الصحية في نفس اليوم. لا تنتظري بلوغ رقم محدد إذا ظهرت علامات مرض.</p></div>
+</section>
+
+<section class="page" id="page-guide">
+  <div class="page-heading"><div><p class="eyebrow" data-i18n="learn">تعلّمي واطمئني</p><h1 data-i18n="guideTitle">دليل الرضاعة الطبيعية</h1><p data-i18n="guideSub">خطوات عملية وواضحة للأيام الأولى.</p></div><span class="page-emoji">🌼</span></div>
+  <div class="guide-grid">
+    <article class="card guide-card"><div class="guide-icon">🤱</div><h3 data-i18n="cradle">وضعية المهد</h3><ol><li data-i18n="cradle1">اجلسي مع إسناد ظهركِ والقدمين.</li><li data-i18n="cradle2">اسندي رأس الطفل على ثنية ذراعكِ، واجعلي جسمه مواجهاً لجسمكِ.</li><li data-i18n="cradle3">قرّبي الطفل إلى الثدي، لا تنحني أنتِ إليه.</li></ol></article>
+    <article class="card guide-card"><div class="guide-icon">🫶</div><h3 data-i18n="football">وضعية كرة القدم</h3><ol><li data-i18n="football1">ضعي الطفل بجانبكِ تحت ذراعكِ.</li><li data-i18n="football2">اسندي كتفيه ورقبته بيدكِ، وقدميه باتجاه ظهركِ.</li><li data-i18n="football3">مفيدة أحياناً بعد القيصرية أو عند الحاجة لدعم الرأس.</li></ol></article>
+    <article class="card guide-card"><div class="guide-icon">🌙</div><h3 data-i18n="sideLying">الرضاعة على الجانب</h3><ol><li data-i18n="side1">استلقي على جانبكِ مع وسادة لدعمكِ.</li><li data-i18n="side2">اجعلي الطفل مواجهاً لكِ وبطنه باتجاه بطنكِ.</li><li data-i18n="side3">تأكدي من بقاء أنف الطفل وفمه مكشوفين، ثم أعيديه إلى مكان نوم آمن بعد الرضعة.</li></ol></article>
+    <article class="card guide-card"><div class="guide-icon">💧</div><h3 data-i18n="engorgement">احتقان الثدي</h3><ul><li data-i18n="eng1">أرضعي بشكل متكرر حسب طلب الطفل.</li><li data-i18n="eng2">استخدمي كمادة باردة بعد الرضعة لتخفيف التورم.</li><li data-i18n="eng3">اعصري كمية قليلة يدوياً لتليين الهالة إذا صعب الالتقام.</li><li data-i18n="eng4">تجنبي التدليك العنيف والضغط القوي.</li></ul></article>
+    <article class="card guide-card"><div class="guide-icon">🌷</div><h3 data-i18n="soreNipples">ألم أو تشقق الحلمة</h3><ul><li data-i18n="nip1">الألم المستمر غالباً يحتاج تقييم الالتقام والوضعية.</li><li data-i18n="nip2">فكي الشفط بإدخال إصبع نظيف بلطف عند زاوية الفم.</li><li data-i18n="nip3">اطلبي مساعدة مختصة بالرضاعة إذا استمر الألم أو ظهر جرح.</li></ul></article>
+    <article class="card guide-card"><div class="guide-icon">👶</div><h3 data-i18n="goodLatch">علامات الالتقام الجيد</h3><ul><li data-i18n="latch1">فم الطفل مفتوح جيداً والذقن ملاصق للثدي.</li><li data-i18n="latch2">تسمعين أو تلاحظين البلع بعد بدء تدفق الحليب.</li><li data-i18n="latch3">لا يوجد ألم حاد مستمر، ويبدو الطفل مرتاحاً بعد الرضعة.</li></ul></article>
+  </div>
+  <p class="info-strip">ⓘ <span data-i18n="guideNote">إذا لم يستطع الطفل الالتقام أو كان الألم شديداً، اطلبي مساعدة مستشارة رضاعة أو ممرضة/طبيب.</span></p>
+</section>
+
+<section class="page" id="page-recovery">
+  <div class="page-heading"><div><p class="eyebrow" data-i18n="momcare">صحتكِ مهمة أيضاً</p><h1 data-i18n="recoveryTitle">متابعة تعافي الأم</h1><p data-i18n="recoverySub">فحص يومي بسيط يساعدكِ على ملاحظة التغيرات.</p></div><span class="page-emoji">🌷</span></div>
+  <article class="card form-card"><h3 data-i18n="dailyCheck">الفحص اليومي</h3><form id="recoveryForm">
+    <div class="check-grid">
+      <label class="check-item"><span data-i18n="bleeding">النزف النفاسي</span><select id="bleeding"><option value="normal" data-i18n="bleedNormal">خفيف/يتناقص</option><option value="heavy" data-i18n="bleedHeavy">غزير أو يزداد</option><option value="clots" data-i18n="bleedClots">جلطات كبيرة</option></select></label>
+      <label class="check-item"><span data-i18n="wound">الجرح (إن وجد)</span><select id="wound"><option value="ok" data-i18n="woundOk">دون تغير مقلق</option><option value="red" data-i18n="woundRed">احمرار/تورم/إفرازات</option><option value="open" data-i18n="woundOpen">انفتاح الجرح</option></select></label>
+      <label class="check-item"><span data-i18n="sleep">النوم والراحة</span><select id="sleep"><option value="good" data-i18n="sleepGood">مقبول</option><option value="poor" data-i18n="sleepPoor">قليل جداً</option></select></label>
+      <label class="check-item"><span data-i18n="mood">المزاج</span><select id="mood"><option value="good" data-i18n="moodGood">مستقر</option><option value="low" data-i18n="moodLow">حزن/قلق مستمر</option><option value="unsafe" data-i18n="moodUnsafe">أفكار بإيذاء نفسي أو الطفل</option></select></label>
+      <label class="check-item"><span data-i18n="fever">حرارة أو قشعريرة</span><select id="fever"><option value="no" data-i18n="no">لا</option><option value="yes" data-i18n="yes">نعم</option></select></label>
+      <label class="check-item"><span data-i18n="breastPain">ألم/احمرار شديد بالثدي</span><select id="breastPain"><option value="no" data-i18n="no">لا</option><option value="yes" data-i18n="yes">نعم</option></select></label>
+    </div>
+    <label for="recoveryNote" data-i18n="notesOptional">ملاحظات (اختياري)</label><textarea id="recoveryNote" rows="2"></textarea><button class="primary-btn" type="submit" data-i18n="saveCheck">حفظ الفحص اليومي</button></form><div id="recoveryStatus" class="status-message"></div></article>
+  <p class="small-note" data-i18n="recoveryDisclaimer">هذا السجل للتذكير والمتابعة ولا يشخّص المضاعفات. اتبعي تعليمات فريقكِ الصحي بعد الولادة.</p>
+</section>
+
+<section class="page" id="page-alerts">
+  <div class="page-heading"><div><p class="eyebrow" data-i18n="dontIgnore">لا تتجاهلي هذه العلامات</p><h1 data-i18n="alertsTitle">علامات الخطر</h1><p data-i18n="alertsSub">معرفة متى تطلبين المساعدة قد تنقذ الحياة.</p></div><span class="page-emoji">🚨</span></div>
+  <div class="emergency-banner"><strong data-i18n="emergencyNow">اطلبي الطوارئ فوراً عند وجود أي علامة شديدة أدناه.</strong><p data-i18n="emergencyText">لا تنتظري رداً من التطبيق ولا تعتمدي عليه لتقييم الحالة.</p></div>
+  <div class="alert-list">
+    <article class="alert-card urgent"><span>🩸</span><div><h3 data-i18n="bleedAlert">نزف شديد مفاجئ</h3><p data-i18n="bleedAlertText">نزف يملأ فوطة صحية خلال ساعة أو أقل، جلطات كبيرة، دوخة شديدة أو إغماء.</p><b data-i18n="emergencyAction">الطوارئ الآن.</b></div></article>
+    <article class="alert-card urgent"><span>🫁</span><div><h3 data-i18n="breathAlert">ضيق التنفس أو ألم الصدر</h3><p data-i18n="breathAlertText">صعوبة التنفس، ألم الصدر، تسارع شديد بالقلب أو إغماء.</p><b data-i18n="emergencyAction">الطوارئ الآن.</b></div></article>
+    <article class="alert-card urgent"><span>🧠</span><div><h3 data-i18n="mentalAlert">خطر على سلامتكِ أو سلامة الطفل</h3><p data-i18n="mentalAlertText">أفكار أو نية لإيذاء نفسكِ أو الطفل، ارتباك شديد أو سماع/رؤية أشياء غير موجودة.</p><b data-i18n="mentalAction">لا تبقي وحدكِ؛ اطلبي الطوارئ ومساعدة شخص موثوق فوراً.</b></div></article>
+    <article class="alert-card soon"><span>🌡️</span><div><h3 data-i18n="mastitis">حرارة أو التهاب الثدي المحتمل</h3><p data-i18n="mastitisText">حرارة 38°م أو أكثر، قشعريرة، أو منطقة حمراء ساخنة ومؤلمة في الثدي.</p><b data-i18n="sameDay">تواصلي مع الطبيب/المركز الصحي اليوم؛ وإذا كنتِ شديدة المرض فاذهبي للطوارئ.</b></div></article>
+    <article class="alert-card soon"><span>🩹</span><div><h3 data-i18n="woundAlert">مشكلة في جرح الولادة</h3><p data-i18n="woundAlertText">ازدياد الألم أو الاحمرار أو التورم، خروج قيح أو رائحة كريهة، أو انفتاح الجرح.</p><b data-i18n="sameDay">تقييم طبي في نفس اليوم.</b></div></article>
+    <article class="alert-card soon"><span>💔</span><div><h3 data-i18n="depressionAlert">أعراض اكتئاب ما بعد الولادة</h3><p data-i18n="depressionText">حزن أو قلق شديد ومستمر، فقدان الاهتمام، صعوبة أداء المهام أو الشعور بالعجز.</p><b data-i18n="mentalHelp">اطلبي تقييماً صحياً قريباً؛ وإذا ظهرت أفكار إيذاء النفس/الطفل فهذه حالة طارئة.</b></div></article>
+    <article class="alert-card soon"><span>👶</span><div><h3 data-i18n="babyAlert">علامات مقلقة عند الطفل</h3><p data-i18n="babyAlertText">صعوبة إيقاظه، ضعف شديد في الرضاعة، قلة واضحة في البول، صعوبة التنفس أو حرارة 38°م فأكثر لدى رضيع دون 3 أشهر.</p><b data-i18n="babyAction">اطلبي تقييماً طبياً عاجلاً.</b></div></article>
+  </div>
+  <p class="small-note" data-i18n="alertDisclaimer">التطبيق لا يرسل تنبيهاً تلقائياً ولا يتصل بخدمات الطوارئ. عند الشك، تواصلي مع مقدم الرعاية الصحية.</p>
+</section>
+
+<section class="page" id="page-settings">
+  <div class="page-heading"><div><p class="eyebrow" data-i18n="yourData">بياناتكِ وخصوصيتكِ</p><h1 data-i18n="settingsTitle">الإعدادات والنسخ الاحتياطي</h1><p data-i18n="settingsSub">تحكمي باللغة واحتفظي بنسخة من سجلاتكِ.</p></div><span class="page-emoji">⚙️</span></div>
+  <article class="card settings-card"><h3 data-i18n="language">اللغة</h3><p data-i18n="languageDesc">يمكنكِ التبديل بين العربية والإنجليزية في أي وقت.</p><button class="secondary-btn" id="langSettings">English / العربية</button></article>
+  <article class="card settings-card"><h3 data-i18n="backup">النسخ الاحتياطي</h3><p data-i18n="backupDesc">صدّري سجلات الرضاعة والحفاضات والتعافي كملف JSON، ثم استعيديه على هذا الجهاز أو جهاز آخر.</p><div class="button-row"><button class="primary-btn" id="exportBtn" data-i18n="export">تصدير نسخة احتياطية</button><label class="secondary-btn file-label"><span data-i18n="import">استعادة نسخة</span><input id="importFile" type="file" accept="application/json,.json" hidden></label></div><div id="backupStatus" class="status-message"></div></article>
+  <article class="card settings-card"><h3 data-i18n="dataManagement">إدارة البيانات</h3><p data-i18n="dataManagementDesc">تُخزّن البيانات محلياً على جهازكِ ولا تُرسل إلى خادم في هذه النسخة.</p><button class="danger-btn" id="clearBtn" data-i18n="clear">حذف جميع البيانات</button></article>
+  <article class="card settings-card"><h3 data-i18n="about">حول LactaCare</h3><p data-i18n="aboutText">أداة تثقيفية وتنظيمية لدعم الأم خلال فترة ما بعد الولادة. ليست بديلاً عن الطبيب أو الممرضة أو استشارية الرضاعة.</p><small>Version 1.0 · LactaCare</small></article>
+</section>
+<footer class="footer">LactaCare <span>♡</span> <small data-i18n="footer">صُمم لدعم الأم والطفل</small></footer>
+</main></div>
+<div id="toast" class="toast" role="status"></div>
+<script src="app.js"></script>
+</body></html>
